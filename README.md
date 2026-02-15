@@ -1,18 +1,26 @@
-# [nom]
+# makefile-test
 
-## À propos de [nom]
+## À propos de makefile-test
 
+Cours et exemples de fichiers Makefile pour [42 Paris](https://42.fr).
 
-## Fonctionnalités
+## Utilisation
 
-
-## Installation
-
-### Clonez le dépôt
+### Cloner le depot
 
 ````bash
-git clone https://github.com/enioaiello/[nom].git
+git clone https://github.com/enioaiello/makefile-test.git
 ````
+
+### Consulter les fichiers de test
+
+```bash
+cd makefile-test/docs/tests/
+```
+
+### Consulter la documentation
+
+La documentation est disponible sur [le Wiki](https://github.com/enioaiello/makefile-test/wiki) ainsi que sur les [ressources externes](https://makefiletutorial.com/).
 
 ## Contribution
 
